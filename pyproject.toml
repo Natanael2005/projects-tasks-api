@@ -1,0 +1,26 @@
+[project]
+name = "projects-tasks-api"
+version = "0.1.0"
+description = "API REST para administrar proyectos y sus tareas asociadas."
+require-python = ">=3.12"
+authors = [
+    { name = "Felipe Natanael Chan Uc", email = "felipenatael33@gmail.com" }
+]
+
+#RUFF
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["*/migrations/*"]
+[tool.ruff.lint]
+select = [
+"E", # pycodestyle
+"W", # pycodestyle (avisos)
+"F", # pyflakes
+"I", # orden de imports
+"B", # flake8-bugbear
+"UP", # pyupgrade
+"DJ", # flake8-django
+]
+

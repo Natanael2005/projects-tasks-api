@@ -1,0 +1,17 @@
+# Entornos virtuales
+.venv/
+venv/
+# Variables de entorno (nunca subir credenciales)
+.env
+# Python
+__pycache__/
+*.py[cod]
+# Django
+*.sqlite3
+# Herramientas
+.ruff_cache/
+# Editores / sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
