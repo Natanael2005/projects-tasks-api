@@ -56,7 +56,7 @@ Copia la plantilla: `copy .env.example .env` (Windows) o `cp .env.example .env` 
 ## Ejecución con Docker
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/Natanael2005/projects-tasks-api.git
 cd projects-tasks-api
 docker compose up --build
 ```
@@ -77,7 +77,7 @@ python -m venv .venv
 .venv\Scripts\activate              # Linux/macOS: source .venv/bin/activate
 pip install -r requirements-dev.txt
 
-# 2. Base de datos (después copia .env.example a .env con tus credenciales)
+# 2. Base de datos (después copia .env.example a .env y ajusta DJANGO_SECRET_KEY y tus credenciales)
 psql -U postgres -c "CREATE DATABASE projects_db;"
 
 # 3. Migraciones
